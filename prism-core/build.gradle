@@ -1,0 +1,10 @@
+description = 'Prism Core: 棱镜抽象基础与默认插槽实现'
+
+dependencies {
+    api project(':prism-sdk')
+    compileOnly platform('org.springframework.boot:spring-boot-dependencies:3.3.5')
+    compileOnly 'org.springframework.boot:spring-boot-autoconfigure'
+
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
